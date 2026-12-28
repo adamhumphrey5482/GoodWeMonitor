@@ -81,7 +81,7 @@ The [case-and-stand](case-and-stand) folder has two files to 3D print:
 
 The files suggest 3 walls and 15% infill. Four screws join the stand to the back of the case, through holes about 4 mm wide.
 
-The case is adapted from [Waveshare 7 inch Touch LCD - WIP](https://www.printables.com/model/1919693-waveshare-7-inch-touch-lcd-wip) by [CaptCanadaMan](https://www.printables.com/@CaptCanadaMa_4953344), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **Changes made:** a wider front edge below the screen, with "Goodwe monitor" lettering. The designer hasn't endorsed this project.
+The case is adapted from [Waveshare 7 inch Touch LCD - WIP](https://www.printables.com/model/1919693-waveshare-7-inch-touch-lcd-wip) by [CaptCanadaMan](https://www.printables.com/@CaptCanadaMa_4953344), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **Changes made:** a wider front edge below the screen, with "Goodwe monitor" lettering, and matching air vents and a cable slot through the wall behind it. The designer hasn't endorsed this project.
 
 ## Good to know
 
