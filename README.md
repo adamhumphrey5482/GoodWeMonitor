@@ -54,7 +54,7 @@ Everything is done on the screen, under **SETUP**:
 2. **EV charger (optional):** turn on **Modbus TCP** for the charger in the SolarGo app, then enter its IP address.
 3. **Weather location** and **Time zone**.
 4. **Tariffs:** copy the rates from your electricity bill. Do this early, because money is only counted from then on.
-5. **Solar:** the size of your panels, and which way each input faces. The inverter's maximum output is usually filled in for you. Mark inputs you don't have as **Not used**.
+5. **Solar:** the size of your panels, and which way each input faces. The inverter's maximum output is usually filled in for you. Inputs with nothing connected disappear by themselves after a few sunny days, or mark them **Not used** straight away.
 
 Give the inverter stick and charger a reserved IP address in your router, so they don't move.
 
