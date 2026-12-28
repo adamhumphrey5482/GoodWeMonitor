@@ -6,7 +6,7 @@ It reads your devices over your own home network. There's no cloud, no account a
 
 > **Unofficial.** This is a free hobby project. It isn't made, endorsed or supported by GoodWe.
 
-> **Early version.** It has been tested in a simulator and against readings from one real system, but **it hasn't been tested on the screen itself yet**. The download will be added here once it has.
+> **Early version.** It has been tested in a simulator and against readings from one real system with a **GoodWe GW9.99K-EHB-AU-G11** inverter, but **it hasn't been tested on the screen itself yet**. The download will be added here once it has.
 
 ![Live power flow](pictures/now.png)
 
@@ -23,7 +23,8 @@ It reads your devices over your own home network. There's no cloud, no account a
 
 | Equipment | Works? |
 |---|---|
-| GoodWe EHB hybrid inverter | Yes. This is what it was made on |
+| GoodWe **GW9.99K-EHB-AU-G11** hybrid inverter | Yes. Made for this model and tested against its readings |
+| Other sizes of GoodWe EHB hybrid inverter | Should work, not tested yet |
 | Other GoodWe hybrids with the same data format (ET, EH, BT, BH) | Should work, not tested yet |
 | GoodWe ES / EM inverters, and solar-only models (DNS, XS, MS and others) | No |
 | GoodWe HCA G2 EV charger, 7 kW, firmware V6 or newer | Yes. Optional |
