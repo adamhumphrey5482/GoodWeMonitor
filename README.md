@@ -79,6 +79,8 @@ The [case-and-stand](case-and-stand) folder has two files to 3D print:
 
 The files suggest 3 walls and 15% infill. Four screws join the stand to the back of the case, through holes about 4 mm wide.
 
+The case is adapted from [Waveshare 7 inch Touch LCD - WIP](https://www.printables.com/model/1919693-waveshare-7-inch-touch-lcd-wip) by [CaptCanadaMan](https://www.printables.com/@CaptCanadaMa_4953344), used under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). **Changes made:** a wider front edge below the screen, with "Goodwe monitor" lettering. The designer hasn't endorsed this project.
+
 ## Good to know
 
 - It only reads from your inverter and charger. It never changes their settings.
@@ -89,6 +91,6 @@ The files suggest 3 walls and 15% infill. Four screws join the stand to the back
 
 ## Licence and credits
 
-Free to use, but not to change, sell or republish. See [LICENSE.txt](LICENSE.txt).
+Free to use, but not to change, sell or republish. See [LICENSE.txt](LICENSE.txt). The original case design keeps its own, more open licence (CC BY 4.0).
 
 Weather data by [Open-Meteo.com](https://open-meteo.com/) (CC BY 4.0). Knowledge of how the devices send their readings comes from the open-source projects [goodwe](https://github.com/marcelblijleven/goodwe) and [goodwe-ev-modbus](https://github.com/ondrej111/goodwe-ev-modbus). The other software it's built with is listed in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).

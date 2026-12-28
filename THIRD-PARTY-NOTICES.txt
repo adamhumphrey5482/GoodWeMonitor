@@ -32,6 +32,14 @@ Fonts (from the U8g2 collection)
     Helvetica bitmap fonts, by Adobe Systems and Digital Equipment Corporation.
     Logisoso, by Mathieu Gabiot, used under the SIL Open Font License 1.1.
 
+Case design (case-and-stand/case.3mf)
+    Adapted from "Waveshare 7 inch Touch LCD - WIP" by CaptCanadaMan
+    (@CaptCanadaMa_4953344 on Printables), under CC BY 4.0
+    (https://creativecommons.org/licenses/by/4.0/).
+    https://www.printables.com/model/1919693-waveshare-7-inch-touch-lcd-wip
+    Changed: a wider front edge below the screen, with "Goodwe monitor" lettering.
+    Provided without warranty. The designer hasn't endorsed this project.
+
 Data
     Weather data and place search by Open-Meteo.com, under CC BY 4.0
     (https://creativecommons.org/licenses/by/4.0/). Place names from GeoNames.

@@ -15,13 +15,14 @@ published on this page.
    - sell it, or sell a product or service that includes it;
    - publish copies of it somewhere else, or present it as your own work.
 
-3. Software by other people
-   GoodWe Monitor contains software and fonts by other people, listed in
+3. Work by other people
+   GoodWe Monitor contains software, fonts and a case design by other people, listed in
    THIRD-PARTY-NOTICES.txt. Those parts are under their own licences. Nothing in this
    licence limits the rights those licences give you. In particular, for the parts under
    the GNU LGPL 2.1, you may change those parts, use GoodWe Monitor with your changed
    copy, and reverse engineer it to debug those changes. The files you need are in
-   relink-files.zip with each release.
+   relink-files.zip with each release. The case is adapted from a design by CaptCanadaMan
+   under CC BY 4.0. You keep every right that licence gives you in the original design.
 
 4. No connection with GoodWe
    This is an unofficial hobby project. It is not made, endorsed or supported by
