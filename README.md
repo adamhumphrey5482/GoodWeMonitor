@@ -6,16 +6,17 @@ It reads your devices over your own home network. There's no cloud, no account a
 
 > **Unofficial.** This is a free hobby project. It isn't made, endorsed or supported by GoodWe.
 
-> **Early version.** It has been tested in a simulator and against readings from one real system with a **GoodWe GW9.99K-EHB-AU-G11** inverter, but **it hasn't been tested on the screen itself yet**. The download will be added here once it has.
+> **Early version.** It has been tested in a simulator and against readings from one real system with a **GoodWe GW9.99K-EHB-AU-G11** inverter and a **GoodWe HCA G2** EV charger, but **it hasn't been tested on the screen itself yet**. The download will be added here once it has.
 
 ![Live power flow](pictures/now.png)
 
 | | |
 |---|---|
 | ![Every day since you installed it](pictures/history.png) | ![What your solar earns and saves](pictures/revenue.png) |
-| ![Each solar input](pictures/inverter.png) | ![Today's totals](pictures/today.png) |
+| ![Inverter page, showing a GW9.99K-EHB](pictures/inverter.png) | ![Today's totals](pictures/today.png) |
+| ![EV page, with an HCA G2 charging](pictures/ev.png) | ![Connections, with the HCA G2 charger online](pictures/connections.png) |
 
-*The pictures show made-up readings.*
+*The pictures show the equipment it was tested with, a GW9.99K-EHB inverter and an HCA G2 EV charger. The readings, serial numbers and addresses are made up.*
 
 ## Will it work with my system?
 
@@ -27,7 +28,7 @@ It reads your devices over your own home network. There's no cloud, no account a
 | Other sizes of GoodWe EHB hybrid inverter | Should work, not tested yet |
 | Other GoodWe hybrids with the same data format (ET, EH, BT, BH) | Should work, not tested yet |
 | GoodWe ES / EM inverters, and solar-only models (DNS, XS, MS and others) | No |
-| GoodWe HCA G2 EV charger, 7 kW, firmware V6 or newer | Yes. Optional |
+| GoodWe **HCA G2** EV charger, 7 kW, firmware V6 or newer | Yes. Tested against its readings. Optional |
 | GoodWe HCA G2 EV charger, 11 or 22 kW | Should work, not tested yet |
 | Other brands | No |
 
