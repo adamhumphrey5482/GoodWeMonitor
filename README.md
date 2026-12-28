@@ -6,7 +6,7 @@ It reads your devices over your own home network. There's no cloud, no account a
 
 > **Unofficial.** This is a free hobby project. It isn't made, endorsed or supported by GoodWe.
 
-> **Early version.** It has been tested in a simulator and against readings from one real system with a **GoodWe GW9.99K-EHB-AU-G11** inverter and a **GoodWe HCA G2** EV charger, but **it hasn't been tested on the screen itself yet**. The download will be added here once it has.
+> **Early version.** It has been tested in a simulator and against readings from one real system with a **GoodWe GW9.99K-EHB-AU-G11** inverter and a **GoodWe GW7K-HCA-20** (HCA G2) EV charger, but **it hasn't been tested on the screen itself yet**. The download will be added here once it has.
 
 ![Live power flow](pictures/now.png)
 
@@ -14,9 +14,9 @@ It reads your devices over your own home network. There's no cloud, no account a
 |---|---|
 | ![Every day since you installed it](pictures/history.png) | ![What your solar earns and saves](pictures/revenue.png) |
 | ![Inverter page, showing a GW9.99K-EHB](pictures/inverter.png) | ![Today's totals](pictures/today.png) |
-| ![EV page, with an HCA G2 charging](pictures/ev.png) | ![Connections, with the HCA G2 charger online](pictures/connections.png) |
+| ![EV page, with a GW7K-HCA-20 charging](pictures/ev.png) | ![Connections, with the HCA G2 charger online](pictures/connections.png) |
 
-*The pictures show the equipment it was tested with, a GW9.99K-EHB inverter and an HCA G2 EV charger. The readings, serial numbers and addresses are made up.*
+*The pictures show the equipment it was tested with, a GW9.99K-EHB inverter and a GW7K-HCA-20 EV charger. The readings, serial numbers and addresses are made up. Your screen shows the inverter model your own inverter reports. It doesn't name the charger model, because the charger doesn't report it.*
 
 ## Will it work with my system?
 
@@ -28,8 +28,8 @@ It reads your devices over your own home network. There's no cloud, no account a
 | Other sizes of GoodWe EHB hybrid inverter | Should work, not tested yet |
 | Other GoodWe hybrids with the same data format (ET, EH, BT, BH) | Should work, not tested yet |
 | GoodWe ES / EM inverters, and solar-only models (DNS, XS, MS and others) | No |
-| GoodWe **HCA G2** EV charger, 7 kW, firmware V6 or newer | Yes. Tested against its readings. Optional |
-| GoodWe HCA G2 EV charger, 11 or 22 kW | Should work, not tested yet |
+| GoodWe **GW7K-HCA-20** EV charger (HCA G2, 7 kW), firmware V6 or newer | Yes. Tested against its readings. Optional |
+| Other HCA G2 chargers: GW11K-HCA-20 and GW22K-HCA-20 | Should work, not tested yet |
 | Other brands | No |
 
 The inverter needs its GoodWe WiFi/LAN stick on the same network as the screen. Time zones are for Australia and New Zealand for now, and money is shown in dollars and cents.
