@@ -16,7 +16,7 @@ It reads your devices over your own home network. There's no cloud, no account a
 | ![Inverter page, showing a GW9.99K-EHB](pictures/inverter.png) | ![Today's totals](pictures/today.png) |
 | ![EV page, with a GW7K-HCA-20 charging](pictures/ev.png) | ![Connections, with the HCA G2 charger online](pictures/connections.png) |
 
-*The pictures show the equipment it was tested with, a GW9.99K-EHB inverter and a GW7K-HCA-20 EV charger. The readings, serial numbers and addresses are made up. Your screen shows the inverter model your own inverter reports. It doesn't name the charger model, because the charger doesn't report it.*
+*The pictures show the equipment it was tested with, a GW9.99K-EHB inverter and a GW7K-HCA-20 EV charger. The readings, serial numbers and addresses are made up. Your screen shows the models of your own inverter and charger.*
 
 ## Will it work with my system?
 
@@ -26,13 +26,16 @@ It reads your devices over your own home network. There's no cloud, no account a
 |---|---|
 | GoodWe **GW9.99K-EHB-AU-G11** hybrid inverter | Yes. Made for this model and tested against its readings |
 | Other sizes of GoodWe EHB hybrid inverter | Should work, not tested yet |
-| Other GoodWe hybrids with the same data format (ET, EH, BT, BH) | Should work, not tested yet |
-| GoodWe ES / EM inverters, and solar-only models (DNS, XS, MS and others) | No |
+| Other GoodWe hybrids with the same data format (ET, EH, BT, BH, and second-generation ES and EM) | Should work, not tested yet |
+| First-generation GoodWe ES, EM and BP battery inverters | **Experimental.** Not tested on a real one |
+| GoodWe solar-only inverters (DNS, XS, MS, DT) | **Experimental.** Not tested on a real one. Home use, grid and money figures need a GoodWe grid meter |
 | GoodWe **GW7K-HCA-20** EV charger (HCA G2, 7 kW), firmware V6 or newer | Yes. Tested against its readings. Optional |
 | Other HCA G2 chargers: GW11K-HCA-20 and GW22K-HCA-20 | Should work, not tested yet |
 | Other brands | No |
 
 The inverter needs its GoodWe WiFi/LAN stick on the same network as the screen. Time zones are for Australia and New Zealand for now, and money is shown in dollars and cents.
+
+**Experimental** means the readings are decoded from the open-source [goodwe](https://github.com/marcelblijleven/goodwe) project's notes and checked against its sample data, but never on a real inverter. Compare the figures with SEMS+ before you rely on them. On ES, EM and BP models, today's grid and battery totals are added up by the screen, so they miss any time it's switched off. Solar-only inverters switch off at night, so their readings pause until morning.
 
 If you try it on an untested model, please tell me how it goes under **Issues**. Leave out passwords and serial numbers. The INVERTER and EV pages show serial numbers, so cover them in photos.
 
@@ -52,13 +55,15 @@ If no port appears, install the CH34x driver linked from Waveshare's page for th
 
 Everything is done on the screen, under **SETUP**:
 
-1. **Connections:** choose your Wi-Fi. The inverter is found by itself. If it isn't, type in its IP address from your router.
-2. **EV charger (optional):** turn on **Modbus TCP** for the charger in the SolarGo app, then enter its IP address.
+1. **Connections:** choose your Wi-Fi. The inverter is found by itself. If it isn't, type in its IP address from your router. **Inverter type** is best left on **Automatic**, which tries each type and keeps the one that answers properly. If the readings don't appear, try choosing your type by hand.
+2. **EV charger (optional):** turn on **Modbus TCP** for the charger in the SolarGo app, then enter its IP address. The EV page works out the charger's model from the size it reports.
 3. **Weather location** and **Time zone**.
 4. **Tariffs:** copy the rates from your electricity bill. Do this early, because money is only counted from then on.
-5. **Solar:** the size of your panels, and which way each input faces. The inverter's maximum output is usually filled in for you. Inputs with nothing connected disappear by themselves after a few sunny days, or mark them **Not used** straight away.
+5. **Solar:** the size of your panels, and which way each input faces. The inverter's maximum output is usually filled in for you. Inputs with nothing connected disappear by themselves after a few sunny days, or mark them **Not used** straight away. The inverter's name is filled in too, but it may be cut short. Type the full one under **Inverter name** if you like.
 
 Give the inverter stick and charger a reserved IP address in your router, so they don't move.
+
+![Choosing the inverter type](pictures/inverter-type.png)
 
 If a device doesn't answer at the right address, ask your installer whether its **Modbus ID** was changed from GoodWe's usual 247. You can set it on the same screen as the IP address.
 
