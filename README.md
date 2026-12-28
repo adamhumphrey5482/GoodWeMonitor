@@ -58,6 +58,8 @@ Everything is done on the screen, under **SETUP**:
 
 Give the inverter stick and charger a reserved IP address in your router, so they don't move.
 
+If a device doesn't answer at the right address, ask your installer whether its **Modbus ID** was changed from GoodWe's usual 247. You can set it on the same screen as the IP address.
+
 ## Updates
 
 Under **SETUP › Screen & updates › Firmware**, tap **Check now**, or choose **Install at night**. Your settings and history are kept.
