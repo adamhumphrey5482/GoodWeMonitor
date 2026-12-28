@@ -1,0 +1,37 @@
+GoodWe Monitor - free-to-use licence
+Copyright (c) 2026 the author of GoodWe Monitor. All rights reserved.
+
+GoodWe Monitor is free to use. It is not open source. "GoodWe Monitor" here means
+the firmware, the case and stand files, the pictures and the instructions
+published on this page.
+
+1. You may
+   - download it and use it for free, on as many of your own screens as you like;
+   - print the case and stand for yourself, or for someone else without charge;
+   - share a link to this page.
+
+2. You may not, without the author's written permission
+   - change GoodWe Monitor, or publish or pass on a changed copy;
+   - sell it, or sell a product or service that includes it;
+   - publish copies of it somewhere else, or present it as your own work.
+
+3. Software by other people
+   GoodWe Monitor contains software and fonts by other people, listed in
+   THIRD-PARTY-NOTICES.txt. Those parts are under their own licences. Nothing in this
+   licence limits the rights those licences give you. In particular, for the parts under
+   the GNU LGPL 2.1, you may change those parts, use GoodWe Monitor with your changed
+   copy, and reverse engineer it to debug those changes. The files you need are in
+   relink-files.zip with each release.
+
+4. No connection with GoodWe
+   This is an unofficial hobby project. It is not made, endorsed or supported by
+   GoodWe. GoodWe, SEMS+, SolarGo and Lynx are names belonging to their owners.
+
+5. No warranty
+   GoodWe Monitor is provided "as is", without warranty of any kind. Its figures are
+   estimates for information only. Don't rely on them for safety, billing, tax or
+   electrical work. To the extent the law allows, the author is not liable for any loss
+   or damage from using it. Nothing here removes rights you have by law that can't be
+   excluded, such as those under the Australian Consumer Law.
+
+6. If you break these terms, your permission to use GoodWe Monitor ends.
