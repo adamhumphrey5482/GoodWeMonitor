@@ -32,7 +32,7 @@ It reads your devices over your own home network. There's no cloud, no account a
 
 The inverter needs its GoodWe WiFi/LAN stick on the same network as the screen. Time zones are for Australia and New Zealand for now, and money is shown in dollars and cents.
 
-If you try it on an untested model, please tell me how it goes under **Issues**. Leave out serial numbers and passwords.
+If you try it on an untested model, please tell me how it goes under **Issues**. Leave out passwords and serial numbers. The INVERTER and EV pages show serial numbers, so cover them in photos.
 
 ## Install
 
@@ -54,7 +54,7 @@ Everything is done on the screen, under **SETUP**:
 2. **EV charger (optional):** turn on **Modbus TCP** for the charger in the SolarGo app, then enter its IP address.
 3. **Weather location** and **Time zone**.
 4. **Tariffs:** copy the rates from your electricity bill. Do this early, because money is only counted from then on.
-5. **Solar:** the size of your panels, which way each input faces, and your inverter's maximum output. Mark inputs you don't have as **Not used**.
+5. **Solar:** the size of your panels, and which way each input faces. The inverter's maximum output is usually filled in for you. Mark inputs you don't have as **Not used**.
 
 Give the inverter stick and charger a reserved IP address in your router, so they don't move.
 
