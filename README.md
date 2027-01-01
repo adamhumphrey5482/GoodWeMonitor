@@ -12,10 +12,10 @@ It reads your devices over your own home network. There's no cloud, no account a
 
 | | |
 |---|---|
-| ![Delay charging menu](pictures/delay-charging.png) | ![Inverter page, showing a GW9.99K-EHB](pictures/inverter.png) |
+| ![Delay charging menu](pictures/delay-charging.png) | ![Delay charging times, limit and months](pictures/delay-times.png) |
+| ![Inverter page, showing a GW9.99K-EHB](pictures/inverter.png) | ![Today's totals](pictures/today.png) |
 | ![Every day since you installed it](pictures/history.png) | ![What your solar earns and saves](pictures/revenue.png) |
-| ![Today's totals](pictures/today.png) | ![EV page, with a GW7K-HCA-20 charging](pictures/ev.png) |
-| ![Connections, with the HCA G2 charger online](pictures/connections.png) | ![Choosing the inverter type](pictures/inverter-type.png) |
+| ![EV page, with a GW7K-HCA-20 charging](pictures/ev.png) | ![Connections, with the HCA G2 charger online](pictures/connections.png) |
 
 *The pictures show the equipment it was tested with, a GW9.99K-EHB inverter and a GW7K-HCA-20 EV charger. The readings, serial numbers and addresses are made up. Your screen shows the models of your own inverter and charger.*
 
@@ -78,9 +78,18 @@ If Smart Charge is set up in the GoodWe app, a light at the bottom left of the N
 - **On cloudy days:** the day's solar forecast is below an amount you choose.
 - **When solar stays low:** the last 30 minutes averaged less than you choose, from 9:30.
 
-The automatic part is off until you turn it on. It acts at most once a day, and turns delay charging back on at 20:00 if it was the one that turned it off. The charging hours, export limit and months stay as you set them in the GoodWe app.
+The automatic part is off until you turn it on. It acts at most once a day, and turns delay charging back on at 20:00 if it was the one that turned it off.
 
-This needs an EHB or ET type inverter with the newer stick (Modbus TCP). The switch was tested on a GW9.99K-EHB from a computer, but not yet from the screen. GoodWe doesn't publish how it works, so check the GoodWe app the first time you use it.
+**Times and limit**, in the same menu, changes the rest of GoodWe's Smart Charge page:
+
+- when charging starts and ends, in half-hour steps
+- the peak power limit, which is the most sent to the grid, as a percentage of the inverter's rated power
+- whether solar goes to the battery or the grid first
+- the months it's active
+
+![Times and limit](pictures/delay-times.png)
+
+This needs an EHB or ET type inverter with the newer stick (Modbus TCP). Turning it on and off was tested on a GW9.99K-EHB from a computer, but not yet from the screen. The times, limit, battery or grid first, and months are read correctly from that inverter, but **changing them hasn't been tested on a real one yet**. GoodWe doesn't publish how these settings work, so check the GoodWe app after each kind of change the first time.
 
 ![Delay charging menu](pictures/delay-charging.png)
 
@@ -109,7 +118,7 @@ The case is adapted from [Waveshare 7 inch Touch LCD - WIP](https://www.printabl
 
 ## Good to know
 
-- It changes one setting only, the inverter's Delay/Demand switch, when you tap it or turn on the automatic option. Everything else is only read, and the charger's settings are never changed.
+- It only changes the inverter's Smart Charge settings described under **Delay charging**, when you change them or turn on the automatic option. Everything else is only read, and the charger's settings are never changed.
 - Your Wi-Fi password, readings and history stay on the screen.
 - It uses the internet for the clock, the weather and updates. The weather service receives the location you set.
 - The inverter stick answers one device at a time. If you also use Home Assistant or similar, set **Read devices** to a longer time.
