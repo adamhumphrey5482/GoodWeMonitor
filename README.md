@@ -72,13 +72,22 @@ If a device doesn't answer at the right address, ask your installer whether its 
 
 GoodWe's **Smart Charge** has a **Delay/Demand** option that saves battery charging for set hours, so more of the morning's solar is exported. It suits sunny days. On a dull day the battery may not fill up.
 
-If Smart Charge is set up in the GoodWe app, a light at the bottom left of the NOW page shows whether delay charging is on (green), off (red) or can't be read (grey). Tap it, or the button on the INVERTER page, to open the menu. There you can turn it on or off, or let the screen turn it off by itself:
+If Smart Charge is set up in the GoodWe app, a light at the bottom left of the NOW page shows whether delay charging is on (green), off (red) or can't be read (grey). Tap it, or the button on the INVERTER page, to open the menu. There you can turn it on or off, or let the screen do it by itself.
 
-- **On rainy days:** rain is forecast for 4 or more hours between 7:00 and 17:00.
-- **On cloudy days:** the day's solar forecast is below an amount you choose.
-- **When solar stays low:** the last 30 minutes averaged less than you choose, from 9:30.
+**Turns off** when:
 
-The automatic part is off until you turn it on. It acts at most once a day, and turns delay charging back on at 20:00 if it was the one that turned it off.
+- **The battery is low:** under 45%, so it starts filling straight away.
+- **It's a rainy day:** rain is forecast for 4 or more hours between 7:00 and 17:00.
+- **It's a cloudy day:** the day's solar forecast is below an amount you choose.
+- **Solar stays low:** the last 30 minutes averaged less than you choose, from 9:30.
+
+**Turns on** when solar stays high: an average of at least 3 kW for 30 minutes, with the battery at 60% or more.
+
+You can change every level and time. Both halves are off until you turn them on, and only act from 7:00 until charging hours start, in the months you chose. Each acts at most once a day. At 20:00 the screen turns delay charging back on if it was the one that turned it off and the battery isn't low. If you turn delay charging off yourself, it won't turn on by itself until the next day.
+
+| | |
+|---|---|
+| ![Automatic: turning off](pictures/delay-automatic.png) | ![Automatic: turning on](pictures/delay-turning-on.png) |
 
 **Times and limit**, in the same menu, changes the rest of GoodWe's Smart Charge page:
 
