@@ -67,6 +67,22 @@ Give the inverter stick and charger a reserved IP address in your router, so the
 
 If a device doesn't answer at the right address, ask your installer whether its **Modbus ID** was changed from GoodWe's usual 247. You can set it on the same screen as the IP address.
 
+## Delay charging
+
+GoodWe's **Smart Charge** has a **Delay/Demand** option that saves battery charging for set hours, so more of the morning's solar is exported. It suits sunny days. On a dull day the battery may not fill up.
+
+If Smart Charge is set up in the GoodWe app, a light at the bottom left of the NOW page shows whether delay charging is on (green), off (red) or can't be read (grey). Tap it, or the button on the INVERTER page, to open the menu. There you can turn it on or off, or let the screen turn it off by itself:
+
+- **On rainy days:** rain is forecast for 4 or more hours between 7:00 and 17:00.
+- **On cloudy days:** the day's solar forecast is below an amount you choose.
+- **When solar stays low:** the last 30 minutes averaged less than you choose, from 9:30.
+
+The automatic part is off until you turn it on. It acts at most once a day, and turns delay charging back on at 20:00 if it was the one that turned it off. The charging hours, export limit and months stay as you set them in the GoodWe app.
+
+This needs an EHB or ET type inverter with the newer stick (Modbus TCP). The switch was tested on a GW9.99K-EHB from a computer, but not yet from the screen. GoodWe doesn't publish how it works, so check the GoodWe app the first time you use it.
+
+![Delay charging menu](pictures/delay-charging.png)
+
 ## Updates
 
 Under **SETUP › Screen & updates › Firmware**, tap **Check now**, or choose **Install at night**. Your settings and history are kept.
@@ -92,7 +108,7 @@ The case is adapted from [Waveshare 7 inch Touch LCD - WIP](https://www.printabl
 
 ## Good to know
 
-- It only reads from your inverter and charger. It never changes their settings.
+- It changes one setting only, the inverter's Delay/Demand switch, when you tap it or turn on the automatic option. Everything else is only read, and the charger's settings are never changed.
 - Your Wi-Fi password, readings and history stay on the screen.
 - It uses the internet for the clock, the weather and updates. The weather service receives the location you set.
 - The inverter stick answers one device at a time. If you also use Home Assistant or similar, set **Read devices** to a longer time.
