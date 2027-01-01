@@ -12,9 +12,10 @@ It reads your devices over your own home network. There's no cloud, no account a
 
 | | |
 |---|---|
+| ![Delay charging menu](pictures/delay-charging.png) | ![Inverter page, showing a GW9.99K-EHB](pictures/inverter.png) |
 | ![Every day since you installed it](pictures/history.png) | ![What your solar earns and saves](pictures/revenue.png) |
-| ![Inverter page, showing a GW9.99K-EHB](pictures/inverter.png) | ![Today's totals](pictures/today.png) |
-| ![EV page, with a GW7K-HCA-20 charging](pictures/ev.png) | ![Connections, with the HCA G2 charger online](pictures/connections.png) |
+| ![Today's totals](pictures/today.png) | ![EV page, with a GW7K-HCA-20 charging](pictures/ev.png) |
+| ![Connections, with the HCA G2 charger online](pictures/connections.png) | ![Choosing the inverter type](pictures/inverter-type.png) |
 
 *The pictures show the equipment it was tested with, a GW9.99K-EHB inverter and a GW7K-HCA-20 EV charger. The readings, serial numbers and addresses are made up. Your screen shows the models of your own inverter and charger.*
 
